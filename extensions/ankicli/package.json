@@ -1,0 +1,23 @@
+{
+  "name": "@openclaw/ankicli",
+  "version": "2026.3.24",
+  "private": true,
+  "description": "OpenClaw tools that adapt the ankicli JSON CLI",
+  "type": "module",
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.24"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
